@@ -1,6 +1,8 @@
 # macOS
 .DS_Store
 
+*.sh
+
 # Python bytecode / caches
 __pycache__/
 *.py[cod]
