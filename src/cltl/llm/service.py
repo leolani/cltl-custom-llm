@@ -37,8 +37,9 @@ class LLMService:
                     config_manager: ConfigurationManager):
         config = config_manager.get_config("cltl.llm")
         topic_object = config.get("topic_object") if "topic_object" in config else None
-
-        return cls(config.get("topic_in"), config.get("topic_out"), topic_object,
+        input_topic = config.get("topic_in")
+        output_topic = config.get("topic_out")
+        return cls(input_topic, output_topic, topic_object,
                    llm, event_bus, resource_manager)
 
     def __init__(self, input_topic: str, output_topic: str, object_topic: Optional[str], llm: LLM,
