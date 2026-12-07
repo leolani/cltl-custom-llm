@@ -21,7 +21,7 @@ NR_OF_HISTORY_TURNS = 12
 # Utterances that are answered with the latest object description without
 # asking the LLM; compared after lowercasing and removing punctuation. Any
 # other phrasing is classified by the LLM, see _is_look_request.
-LOOK = {"what do you see", "what did you see", "look", "what is there", "what s there",
+LOOK = {"what do you see", "what did you see", "what is there", "what's there",
         "what can you see", "describe what you see"}
 NOTHING_SEEN = "I don't see anything at the moment."
 _PUNCTUATION = re.compile(r"[^\w\s]")

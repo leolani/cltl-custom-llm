@@ -13,7 +13,7 @@ logger = logging.getLogger(__name__)
 _DEFAULT_HOST = "http://localhost:9009"
 _DEFAULT_MODEL = "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M"
 _DEFAULT_TEMPERATURE = 0.3
-_DEFAULT_MAX_TOKENS = 150
+_DEFAULT_MAX_TOKENS = 50
 
 _BASE_INSTRUCTION = ("You are a conversational agent talking with a human user. "
                      "Keep your answers short and conversational.")
